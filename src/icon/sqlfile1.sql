@@ -1,0 +1,20 @@
+use bankingsystem;
+create table signup(form_no varchar(30) , name varchar(30) , father_name varchar(30) , DOB varchar(30) , gender varchar(30) , email varchar(30), martial_status varchar(30), address varchar(60) , city varchar(30) , pincode varchar(30) ,state varchar(30));
+select * from signup;
+create table signup2(form_no varchar(30), religion varchar(30) , caste varchar(30) , income varchar(30) , eduaction varchar(30) , occupation varchar(30), pan_no varchar(30) , aadhar varchar(30), scitizen varchar(30) , eAccount varchar(30));
+select * from signup2;
+create table signup31(form_no varchar(30), accounttype varchar(30) , pin varchar(30) , cardno varchar(50) , fac varchar(30));
+select * from signup31;
+create table login1(card_no varchar(30) , pin varchar(30));
+select * from login1;
+create table deposit(pin varchar(30) , date  varchar(30) , amount varchar(100));
+select * from deposit;
+create table fastcash(pin varchar(30) , date varchar(30) , amount varchar(100));
+select * from fastcash;
+create table withdrawl(pin varchar(30) , date varchar(30) , amount varchar(100);
+select * from withdrawl;
+create table masteraccont(form_no varchar(30) , name varchar(30) , father_name varchar(30) , DOB varchar(30) , gender varchar(30) , email varchar(50), martial_status varchar(30), address varchar(60) , city varchar(30) , pincode varchar(30) ,state varchar(30),  religion varchar(30) , caste varchar(30) , income varchar(30) , eduaction varchar(30) , occupation varchar(30), pan_no varchar(30) , aadhar varchar(30), scitizen varchar(30) , eAccount varchar(30), accounttype varchar(30) , pin varchar(30) , cardno varchar(30) , fac varchar(30) ,accountbalance decimal(10,2));
+create table  transactions(pin varchar(30),date varchar(30), amount varchar(100),t_type varchar(30));
+select * from masteraccont;
+
+select * from transactions;

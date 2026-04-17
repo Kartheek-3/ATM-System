@@ -1,0 +1,13 @@
+SET SQL_SAFE_UPDATES = 0;
+delete from deposit;
+delete from fastcash;
+delete from signup;
+delete from signup2;
+delete from signup31;
+delete from signup3;
+delete from login1;
+delete from withdrawl;
+delete from login;
+delete from transactions;
+delete from masteraccont;
+commit;
